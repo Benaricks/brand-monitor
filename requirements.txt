@@ -1,0 +1,8 @@
+streamlit
+pandas
+tweepy
+textblob
+pyttsx3
+requests
+openai
+streamlit-autorefresh
